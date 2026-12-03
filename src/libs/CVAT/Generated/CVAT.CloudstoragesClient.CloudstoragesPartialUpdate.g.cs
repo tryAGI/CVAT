@@ -176,11 +176,13 @@ namespace CVAT
                             if (request.Owner != default)
                             {
 
+                                var __contentOwner = new global::System.Net.Http.StringContent((request.Owner!).ToJson(JsonSerializerContext));
+                                __contentOwner.Headers.ContentType = new global::System.Net.Http.Headers.MediaTypeHeaderValue("application/json");
                                 __httpRequestContent.Add(
-                                    content: new global::System.Net.Http.StringContent(request.Owner.ToJson(JsonSerializerContext)),
+                                    content: __contentOwner,
                                     name: "\"owner\"");
-
                             }
+
                             if (request.CredentialsType != default)
                             {
 
