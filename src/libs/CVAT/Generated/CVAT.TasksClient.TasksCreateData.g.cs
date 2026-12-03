@@ -426,10 +426,11 @@ namespace CVAT
                             if (request.ValidationParams != default)
                             {
 
+                                var __contentValidationParams = new global::System.Net.Http.StringContent((request.ValidationParams!).ToJson(JsonSerializerContext));
+                                __contentValidationParams.Headers.ContentType = new global::System.Net.Http.Headers.MediaTypeHeaderValue("application/json");
                                 __httpRequestContent.Add(
-                                    content: new global::System.Net.Http.StringContent(request.ValidationParams.ToJson(JsonSerializerContext)),
+                                    content: __contentValidationParams,
                                     name: "\"validation_params\"");
-
                             }
 
                             __httpRequest.Content = __httpRequestContent;
