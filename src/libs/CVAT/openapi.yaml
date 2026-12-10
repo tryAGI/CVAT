@@ -2,7 +2,7 @@
   "openapi": "3.0.3",
   "info": {
     "title": "CVAT REST API",
-    "version": "2.84.0 (2.0)",
+    "version": "2.85.0 (2.0)",
     "description": "REST API for Computer Vision Annotation Tool (CVAT)",
     "termsOfService": "https://www.google.com/policies/terms/",
     "contact": {
@@ -3930,8 +3930,9 @@
             "in": "path",
             "name": "id",
             "schema": {
-              "type": "string"
+              "type": "integer"
             },
+            "description": "A unique integer value identifying this user growth data.",
             "required": true
           }
         ],
@@ -3975,8 +3976,9 @@
             "in": "path",
             "name": "id",
             "schema": {
-              "type": "string"
+              "type": "integer"
             },
+            "description": "A unique integer value identifying this user growth data.",
             "required": true
           }
         ],
@@ -4593,6 +4595,9 @@
         "responses": {
           "204": {
             "description": "The invitation has been declined"
+          },
+          "400": {
+            "description": "The invitation is already accepted"
           }
         }
       }
@@ -7477,9 +7482,17 @@
             "name": "filter",
             "required": false,
             "in": "query",
-            "description": "\nJSON Logic filter. This filter can be used to perform complex filtering by grouping rules.\n\nFor example, using such a filter you can get all resources created by you:\n\n    - {\"and\":[{\"==\":[{\"var\":\"owner\"},\"<user>\"]}]}\n\nDetails about the syntax used can be found at the link: https://jsonlogic.com/\n\n Available filter_fields: ['id', 'role', 'user'].",
+            "description": "\nJSON Logic filter. This filter can be used to perform complex filtering by grouping rules.\n\nFor example, using such a filter you can get all resources created by you:\n\n    - {\"and\":[{\"==\":[{\"var\":\"owner\"},\"<user>\"]}]}\n\nDetails about the syntax used can be found at the link: https://jsonlogic.com/\n\n Available filter_fields: ['id', 'is_active', 'role', 'user'].",
             "schema": {
               "type": "string"
+            }
+          },
+          {
+            "name": "is_active",
+            "in": "query",
+            "description": "A simple equality filter for the is_active field",
+            "schema": {
+              "type": "boolean"
             }
           },
           {
@@ -7545,7 +7558,7 @@
             "name": "sort",
             "required": false,
             "in": "query",
-            "description": "Which field to use when ordering the results. Available ordering_fields: ['id', 'role', 'user']",
+            "description": "Which field to use when ordering the results. Available ordering_fields: ['id', 'is_active', 'role', 'user']",
             "schema": {
               "type": "string"
             }
@@ -13945,6 +13958,89 @@
           }
         }
       }
+    },
+    "/api/whats-new/acknowledge": {
+      "post": {
+        "operationId": "whats_new_create_acknowledge",
+        "summary": "Acknowledge displayed updates for the current user",
+        "tags": [
+          "whats-new"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdatesAcknowledgementRequest"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "tokenAuth": []
+          },
+          {
+            "accessTokenAuth": []
+          },
+          {
+            "sessionAuth": [],
+            "csrfAuth": [],
+            "csrfHeaderAuth": []
+          },
+          {
+            "basicAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/vnd.cvat+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UpdatesState"
+                }
+              }
+            },
+            "description": ""
+          }
+        }
+      }
+    },
+    "/api/whats-new/summary": {
+      "get": {
+        "operationId": "whats_new_retrieve_summary",
+        "summary": "Get the What's New popup summary and the current user's seen state",
+        "tags": [
+          "whats-new"
+        ],
+        "security": [
+          {
+            "tokenAuth": []
+          },
+          {
+            "accessTokenAuth": []
+          },
+          {
+            "sessionAuth": [],
+            "csrfAuth": [],
+            "csrfHeaderAuth": []
+          },
+          {
+            "basicAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/vnd.cvat+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UpdatesSummary"
+                }
+              }
+            },
+            "description": ""
+          }
+        }
+      }
     }
   },
   "components": {
@@ -14447,6 +14543,77 @@
           "skeleton",
           "tag"
         ]
+      },
+      "AnnouncementPreview": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "published_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "announce": {
+            "type": "boolean"
+          },
+          "editions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9-]*$"
+            }
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "source": {
+            "$ref": "#/components/schemas/AnnouncementSource"
+          },
+          "image_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "video_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "image_alt": {
+            "type": "string"
+          },
+          "cta": {
+            "type": "string",
+            "description": "Call-to-action button label for opening the announcement URL."
+          },
+          "label": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "announce",
+          "description",
+          "editions",
+          "id",
+          "published_at",
+          "source",
+          "title",
+          "url"
+        ]
+      },
+      "AnnouncementSource": {
+        "enum": [
+          "hugo",
+          "external"
+        ],
+        "type": "string",
+        "description": "* `hugo` - Hugo\n* `external` - External"
       },
       "ArAssignment": {
         "type": "object",
@@ -16210,6 +16377,11 @@
             "type": "string",
             "maxLength": 128
           },
+          "description": {
+            "type": "string",
+            "description": "Markdown description for a native function.",
+            "maxLength": 2048
+          },
           "kind": {
             "$ref": "#/components/schemas/KindEnum"
           },
@@ -16659,6 +16831,18 @@
             "type": "string",
             "minLength": 1,
             "maxLength": 128
+          },
+          "description": {
+            "type": "string",
+            "description": "Markdown description for a native function.",
+            "maxLength": 2048
+          },
+          "preview": {
+            "type": "string",
+            "writeOnly": true,
+            "minLength": 1,
+            "description": "Base64-encoded JPEG preview image for a native function.",
+            "maxLength": 699052
           },
           "kind": {
             "$ref": "#/components/schemas/KindEnum"
@@ -19712,7 +19896,11 @@
           "description": {
             "type": "string"
           },
-          "contact": {}
+          "contact": {},
+          "owner_id": {
+            "type": "integer",
+            "writeOnly": true
+          }
         }
       },
       "PatchedProjectWriteRequest": {
@@ -20227,11 +20415,15 @@
           },
           "MODELS": {
             "type": "boolean"
+          },
+          "WHATS_NEW": {
+            "type": "boolean"
           }
         },
         "required": [
           "ANALYTICS",
-          "MODELS"
+          "MODELS",
+          "WHATS_NEW"
         ]
       },
       "ProjectFileRequest": {
@@ -22365,6 +22557,58 @@
         "type": "string",
         "description": "* `related_image` - related_image"
       },
+      "ReleaseNote": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "published_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "announce": {
+            "type": "boolean"
+          },
+          "editions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9-]*$"
+            }
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "has_edition_sections": {
+            "type": "boolean"
+          },
+          "highlights": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "announce",
+          "description",
+          "editions",
+          "has_edition_sections",
+          "highlights",
+          "published_at",
+          "title",
+          "url",
+          "version"
+        ]
+      },
       "ReplicaJobCreateRequest": {
         "type": "object",
         "properties": {
@@ -23894,6 +24138,106 @@
         "type": "string",
         "description": "* `paid` - PAID\n* `custom` - CUSTOM"
       },
+      "UpdatesAcknowledgementRequest": {
+        "type": "object",
+        "properties": {
+          "release_version": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64,
+            "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+          },
+          "announcements_seen_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "UpdatesState": {
+        "type": "object",
+        "properties": {
+          "last_seen_release_notes_version": {
+            "type": "string"
+          },
+          "last_seen_announcements_date": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "promotion_notifications_allowed": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "last_seen_announcements_date",
+          "last_seen_release_notes_version",
+          "promotion_notifications_allowed"
+        ]
+      },
+      "UpdatesSummary": {
+        "type": "object",
+        "properties": {
+          "edition": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "state": {
+            "$ref": "#/components/schemas/UpdatesState"
+          },
+          "latest_release": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ReleaseNote"
+              }
+            ],
+            "nullable": true
+          },
+          "latest_announced_release": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ReleaseNote"
+              }
+            ],
+            "nullable": true
+          },
+          "announcements": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AnnouncementPreview"
+            }
+          },
+          "unavailable_sources": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AnnouncementSource"
+            },
+            "description": "Sources that could not be refreshed; their content may be missing or stale."
+          },
+          "release_history_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "announcement_history_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "updates_history_url": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "announcement_history_url",
+          "announcements",
+          "edition",
+          "latest_announced_release",
+          "latest_release",
+          "release_history_url",
+          "state",
+          "unavailable_sources",
+          "updates_history_url"
+        ]
+      },
       "Usage": {
         "type": "object",
         "properties": {
@@ -24148,6 +24492,16 @@
           },
           "promotion_notifications_allowed": {
             "type": "boolean"
+          },
+          "last_seen_release_notes_version": {
+            "type": "string",
+            "readOnly": true
+          },
+          "last_seen_announcements_date": {
+            "type": "string",
+            "format": "date-time",
+            "readOnly": true,
+            "nullable": true
           }
         }
       },

@@ -33,6 +33,12 @@ namespace CVAT
         public object? Contact { get; set; }
 
         /// <summary>
+        /// Included only in requests
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("owner_id")]
+        public int? OwnerId { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -45,6 +51,9 @@ namespace CVAT
         /// <param name="name"></param>
         /// <param name="description"></param>
         /// <param name="contact"></param>
+        /// <param name="ownerId">
+        /// Included only in requests
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -52,12 +61,14 @@ namespace CVAT
             string? slug,
             string? name,
             string? description,
-            object? contact)
+            object? contact,
+            int? ownerId)
         {
             this.Slug = slug;
             this.Name = name;
             this.Description = description;
             this.Contact = contact;
+            this.OwnerId = ownerId;
         }
 
         /// <summary>

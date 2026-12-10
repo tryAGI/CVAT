@@ -34,6 +34,19 @@ namespace CVAT
         public string? Name { get; set; }
 
         /// <summary>
+        /// Markdown description for a native function.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("description")]
+        public string? Description { get; set; }
+
+        /// <summary>
+        /// Base64-encoded JPEG preview image for a native function.<br/>
+        /// Included only in requests
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("preview")]
+        public string? Preview { get; set; }
+
+        /// <summary>
         /// * `detector` - Detector<br/>
         /// * `interactor` - Interactor<br/>
         /// * `reid` - Reid<br/>
@@ -101,6 +114,13 @@ namespace CVAT
         /// Included only in requests
         /// </param>
         /// <param name="name"></param>
+        /// <param name="description">
+        /// Markdown description for a native function.
+        /// </param>
+        /// <param name="preview">
+        /// Base64-encoded JPEG preview image for a native function.<br/>
+        /// Included only in requests
+        /// </param>
         /// <param name="kind">
         /// * `detector` - Detector<br/>
         /// * `interactor` - Interactor<br/>
@@ -124,6 +144,8 @@ namespace CVAT
             string? url,
             string? apiKey,
             string? name,
+            string? description,
+            string? preview,
             global::CVAT.KindEnum? kind,
             global::System.Collections.Generic.IList<global::CVAT.FunctionLabelRequest>? labelsV2,
             int? minPosPoints,
@@ -137,6 +159,8 @@ namespace CVAT
             this.Url = url;
             this.ApiKey = apiKey;
             this.Name = name;
+            this.Description = description;
+            this.Preview = preview;
             this.Kind = kind;
             this.LabelsV2 = labelsV2;
             this.MinPosPoints = minPosPoints;

@@ -185,5 +185,10 @@ namespace CVAT
         /// </summary>
         public WebhooksClient Webhooks { get; }
 
+        /// <summary>
+        ///
+        /// </summary>
+        public WhatsNewClient WhatsNew { get; }
+
     }
 }

@@ -440,6 +440,13 @@ namespace CVAT
         /// Included only in requests
         /// </param>
         /// <param name="name"></param>
+        /// <param name="description">
+        /// Markdown description for a native function.
+        /// </param>
+        /// <param name="preview">
+        /// Base64-encoded JPEG preview image for a native function.<br/>
+        /// Included only in requests
+        /// </param>
         /// <param name="kind">
         /// * `detector` - Detector<br/>
         /// * `interactor` - Interactor<br/>
@@ -463,6 +470,8 @@ namespace CVAT
             string? url = default,
             string? apiKey = default,
             string? name = default,
+            string? description = default,
+            string? preview = default,
             global::CVAT.KindEnum? kind = default,
             global::System.Collections.Generic.IList<global::CVAT.FunctionLabelRequest>? labelsV2 = default,
             int? minPosPoints = default,
@@ -480,6 +489,8 @@ namespace CVAT
                 Url = url,
                 ApiKey = apiKey,
                 Name = name,
+                Description = description,
+                Preview = preview,
                 Kind = kind,
                 LabelsV2 = labelsV2,
                 MinPosPoints = minPosPoints,

@@ -45,6 +45,18 @@ namespace CVAT
         public bool? PromotionNotificationsAllowed { get; set; }
 
         /// <summary>
+        /// Included only in responses
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("last_seen_release_notes_version")]
+        public string? LastSeenReleaseNotesVersion { get; set; }
+
+        /// <summary>
+        /// Included only in responses
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("last_seen_announcements_date")]
+        public global::System.DateTime? LastSeenAnnouncementsDate { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -65,6 +77,12 @@ namespace CVAT
         /// Included only in responses
         /// </param>
         /// <param name="promotionNotificationsAllowed"></param>
+        /// <param name="lastSeenReleaseNotesVersion">
+        /// Included only in responses
+        /// </param>
+        /// <param name="lastSeenAnnouncementsDate">
+        /// Included only in responses
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -74,7 +92,9 @@ namespace CVAT
             bool? githubPromptShown,
             bool? githubPromptSupportClicked,
             bool? githubPromptEnabled,
-            bool? promotionNotificationsAllowed)
+            bool? promotionNotificationsAllowed,
+            string? lastSeenReleaseNotesVersion,
+            global::System.DateTime? lastSeenAnnouncementsDate)
         {
             this.Id = id;
             this.Owner = owner;
@@ -82,6 +102,8 @@ namespace CVAT
             this.GithubPromptSupportClicked = githubPromptSupportClicked;
             this.GithubPromptEnabled = githubPromptEnabled;
             this.PromotionNotificationsAllowed = promotionNotificationsAllowed;
+            this.LastSeenReleaseNotesVersion = lastSeenReleaseNotesVersion;
+            this.LastSeenAnnouncementsDate = lastSeenAnnouncementsDate;
         }
 
         /// <summary>
