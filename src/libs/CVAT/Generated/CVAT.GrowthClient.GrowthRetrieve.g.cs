@@ -27,11 +27,11 @@ namespace CVAT
             };
         partial void PrepareGrowthRetrieveArguments(
             global::System.Net.Http.HttpClient httpClient,
-            ref string id);
+            ref int id);
         partial void PrepareGrowthRetrieveRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
-            string id);
+            int id);
         partial void ProcessGrowthRetrieveResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
@@ -49,7 +49,7 @@ namespace CVAT
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::CVAT.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::CVAT.UserGrowthData> GrowthRetrieveAsync(
-            string id,
+            int id,
             global::CVAT.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -69,7 +69,7 @@ namespace CVAT
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::CVAT.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::CVAT.AutoSDKHttpResponse<global::CVAT.UserGrowthData>> GrowthRetrieveAsResponseAsync(
-            string id,
+            int id,
             global::CVAT.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {

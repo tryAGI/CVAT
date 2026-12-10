@@ -34,6 +34,12 @@ namespace CVAT
         public string? Name { get; set; }
 
         /// <summary>
+        /// Markdown description for a native function.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("description")]
+        public string? Description { get; set; }
+
+        /// <summary>
         /// * `detector` - Detector<br/>
         /// * `interactor` - Interactor<br/>
         /// * `reid` - Reid<br/>
@@ -125,6 +131,9 @@ namespace CVAT
         /// </param>
         /// <param name="url"></param>
         /// <param name="name"></param>
+        /// <param name="description">
+        /// Markdown description for a native function.
+        /// </param>
         /// <param name="kind">
         /// * `detector` - Detector<br/>
         /// * `interactor` - Interactor<br/>
@@ -160,6 +169,7 @@ namespace CVAT
             int? id,
             string? url,
             string? name,
+            string? description,
             global::CVAT.KindEnum? kind,
             global::System.Collections.Generic.IList<global::CVAT.FunctionLabel>? labelsV2,
             int? minPosPoints,
@@ -177,6 +187,7 @@ namespace CVAT
             this.Provider = provider ?? throw new global::System.ArgumentNullException(nameof(provider));
             this.Url = url;
             this.Name = name;
+            this.Description = description;
             this.Kind = kind;
             this.LabelsV2 = labelsV2;
             this.MinPosPoints = minPosPoints;

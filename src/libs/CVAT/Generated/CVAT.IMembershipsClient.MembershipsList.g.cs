@@ -9,6 +9,7 @@ namespace CVAT
         /// </summary>
         /// <param name="xOrganization"></param>
         /// <param name="filter"></param>
+        /// <param name="isActive"></param>
         /// <param name="org"></param>
         /// <param name="orgId"></param>
         /// <param name="page"></param>
@@ -23,6 +24,7 @@ namespace CVAT
         global::System.Threading.Tasks.Task<global::CVAT.PaginatedMembershipReadList> MembershipsListAsync(
             string? xOrganization = default,
             string? filter = default,
+            bool? isActive = default,
             string? org = default,
             int? orgId = default,
             int? page = default,
@@ -38,6 +40,7 @@ namespace CVAT
         /// </summary>
         /// <param name="xOrganization"></param>
         /// <param name="filter"></param>
+        /// <param name="isActive"></param>
         /// <param name="org"></param>
         /// <param name="orgId"></param>
         /// <param name="page"></param>
@@ -52,6 +55,7 @@ namespace CVAT
         global::System.Threading.Tasks.Task<global::CVAT.AutoSDKHttpResponse<global::CVAT.PaginatedMembershipReadList>> MembershipsListAsResponseAsync(
             string? xOrganization = default,
             string? filter = default,
+            bool? isActive = default,
             string? org = default,
             int? orgId = default,
             int? page = default,

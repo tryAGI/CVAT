@@ -27,12 +27,12 @@ namespace CVAT
             };
         partial void PrepareGrowthPartialUpdateArguments(
             global::System.Net.Http.HttpClient httpClient,
-            ref string id,
+            ref int id,
             global::CVAT.PatchedUserGrowthDataRequest request);
         partial void PrepareGrowthPartialUpdateRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
-            string id,
+            int id,
             global::CVAT.PatchedUserGrowthDataRequest request);
         partial void ProcessGrowthPartialUpdateResponse(
             global::System.Net.Http.HttpClient httpClient,
@@ -52,7 +52,7 @@ namespace CVAT
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::CVAT.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::CVAT.UserGrowthData> GrowthPartialUpdateAsync(
-            string id,
+            int id,
 
             global::CVAT.PatchedUserGrowthDataRequest request,
             global::CVAT.AutoSDKRequestOptions? requestOptions = default,
@@ -77,7 +77,7 @@ namespace CVAT
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::CVAT.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::CVAT.AutoSDKHttpResponse<global::CVAT.UserGrowthData>> GrowthPartialUpdateAsResponseAsync(
-            string id,
+            int id,
 
             global::CVAT.PatchedUserGrowthDataRequest request,
             global::CVAT.AutoSDKRequestOptions? requestOptions = default,
@@ -451,7 +451,7 @@ namespace CVAT
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
         public async global::System.Threading.Tasks.Task<global::CVAT.UserGrowthData> GrowthPartialUpdateAsync(
-            string id,
+            int id,
             bool? githubPromptShown = default,
             bool? githubPromptSupportClicked = default,
             bool? promotionNotificationsAllowed = default,

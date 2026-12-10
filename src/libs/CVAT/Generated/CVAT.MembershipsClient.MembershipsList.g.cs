@@ -29,6 +29,7 @@ namespace CVAT
             global::System.Net.Http.HttpClient httpClient,
             ref string? xOrganization,
             ref string? filter,
+            ref bool? isActive,
             ref string? org,
             ref int? orgId,
             ref int? page,
@@ -42,6 +43,7 @@ namespace CVAT
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
             string? xOrganization,
             string? filter,
+            bool? isActive,
             string? org,
             int? orgId,
             int? page,
@@ -64,6 +66,7 @@ namespace CVAT
         /// </summary>
         /// <param name="xOrganization"></param>
         /// <param name="filter"></param>
+        /// <param name="isActive"></param>
         /// <param name="org"></param>
         /// <param name="orgId"></param>
         /// <param name="page"></param>
@@ -78,6 +81,7 @@ namespace CVAT
         public async global::System.Threading.Tasks.Task<global::CVAT.PaginatedMembershipReadList> MembershipsListAsync(
             string? xOrganization = default,
             string? filter = default,
+            bool? isActive = default,
             string? org = default,
             int? orgId = default,
             int? page = default,
@@ -92,6 +96,7 @@ namespace CVAT
             var __response = await MembershipsListAsResponseAsync(
                 xOrganization: xOrganization,
                 filter: filter,
+                isActive: isActive,
                 org: org,
                 orgId: orgId,
                 page: page,
@@ -111,6 +116,7 @@ namespace CVAT
         /// </summary>
         /// <param name="xOrganization"></param>
         /// <param name="filter"></param>
+        /// <param name="isActive"></param>
         /// <param name="org"></param>
         /// <param name="orgId"></param>
         /// <param name="page"></param>
@@ -125,6 +131,7 @@ namespace CVAT
         public async global::System.Threading.Tasks.Task<global::CVAT.AutoSDKHttpResponse<global::CVAT.PaginatedMembershipReadList>> MembershipsListAsResponseAsync(
             string? xOrganization = default,
             string? filter = default,
+            bool? isActive = default,
             string? org = default,
             int? orgId = default,
             int? page = default,
@@ -142,6 +149,7 @@ namespace CVAT
                 httpClient: HttpClient,
                 xOrganization: ref xOrganization,
                 filter: ref filter,
+                isActive: ref isActive,
                 org: ref org,
                 orgId: ref orgId,
                 page: ref page,
@@ -179,6 +187,7 @@ namespace CVAT
                                 baseUri: HttpClient.BaseAddress);
                             __pathBuilder
                                 .AddOptionalParameter("filter", filter)
+                                .AddOptionalParameter("is_active", isActive?.ToString().ToLowerInvariant())
                                 .AddOptionalParameter("org", org)
                                 .AddOptionalParameter("org_id", orgId?.ToString())
                                 .AddOptionalParameter("page", page?.ToString())
@@ -236,6 +245,7 @@ namespace CVAT
                     httpRequestMessage: __httpRequest,
                     xOrganization: xOrganization,
                     filter: filter,
+                    isActive: isActive,
                     org: org,
                     orgId: orgId,
                     page: page,

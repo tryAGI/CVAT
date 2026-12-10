@@ -53,6 +53,8 @@ namespace CVAT
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.AnnotationRequestFunction))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.AnnotationTypeEnum), TypeInfoPropertyName = "AnnotationTypeEnum2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.Count))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.AnnouncementPreview))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.AnnouncementSource), TypeInfoPropertyName = "AnnouncementSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ArAssignment))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ArParams))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ArType), TypeInfoPropertyName = "ArType2")]
@@ -401,6 +403,7 @@ namespace CVAT
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.RelatedFileMetadataDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.RelatedFileMetadataDiscriminatorType), TypeInfoPropertyName = "RelatedFileMetadataDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.RelatedImageMetadataTypeEnum), TypeInfoPropertyName = "RelatedImageMetadataTypeEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ReleaseNote))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ReplicaJobCreateTypeEnum), TypeInfoPropertyName = "ReplicaJobCreateTypeEnum2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.RequestStatus), TypeInfoPropertyName = "RequestStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.RequestDataOperation))]
@@ -426,6 +429,11 @@ namespace CVAT
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ValidationMode), TypeInfoPropertyName = "ValidationMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.TaskWriteRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.Token))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.UpdatesAcknowledgementRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.UpdatesState))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.UpdatesSummary))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::CVAT.AnnouncementPreview>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::CVAT.AnnouncementSource>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.Usage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.OneOf<global::CVAT.CreatedViaEnum?, global::CVAT.NullEnum?>), TypeInfoPropertyName = "OneOfCreatedViaEnumNullEnum2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.WebhookType), TypeInfoPropertyName = "WebhookType2")]
@@ -497,18 +505,10 @@ namespace CVAT
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ShapeType?), TypeInfoPropertyName = "NullableShapeType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.NullEnum?), TypeInfoPropertyName = "NullableNullEnum2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.AnnotationTypeEnum?), TypeInfoPropertyName = "NullableAnnotationTypeEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.AnnouncementSource?), TypeInfoPropertyName = "NullableAnnouncementSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ArType?), TypeInfoPropertyName = "NullableArType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.InputTypeEnum?), TypeInfoPropertyName = "NullableInputTypeEnum2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.OneOf<global::CVAT.ComparatorEnum?, global::CVAT.NullEnum?>?), TypeInfoPropertyName = "NullableOneOfComparatorEnumNullEnum2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ComparatorEnum?), TypeInfoPropertyName = "NullableComparatorEnum2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.BlankEnum?), TypeInfoPropertyName = "NullableBlankEnum2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ChunkType?), TypeInfoPropertyName = "NullableChunkType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ProviderTypeEnum?), TypeInfoPropertyName = "NullableProviderTypeEnum2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.CredentialsTypeEnum?), TypeInfoPropertyName = "NullableCredentialsTypeEnum2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.CreatedViaEnum?), TypeInfoPropertyName = "NullableCreatedViaEnum2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.Type2c0Enum?), TypeInfoPropertyName = "NullableType2c0Enum2")]
     internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -519,6 +519,15 @@ namespace CVAT
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.InputTypeEnum?), TypeInfoPropertyName = "NullableInputTypeEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.OneOf<global::CVAT.ComparatorEnum?, global::CVAT.NullEnum?>?), TypeInfoPropertyName = "NullableOneOfComparatorEnumNullEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ComparatorEnum?), TypeInfoPropertyName = "NullableComparatorEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.BlankEnum?), TypeInfoPropertyName = "NullableBlankEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ChunkType?), TypeInfoPropertyName = "NullableChunkType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ProviderTypeEnum?), TypeInfoPropertyName = "NullableProviderTypeEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.CredentialsTypeEnum?), TypeInfoPropertyName = "NullableCredentialsTypeEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.CreatedViaEnum?), TypeInfoPropertyName = "NullableCreatedViaEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.Type2c0Enum?), TypeInfoPropertyName = "NullableType2c0Enum2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.CvatUsageReasonEnum?), TypeInfoPropertyName = "NullableCvatUsageReasonEnum2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.StorageType?), TypeInfoPropertyName = "NullableStorageType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.StorageMethod?), TypeInfoPropertyName = "NullableStorageMethod2")]
@@ -711,6 +720,8 @@ namespace CVAT
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::CVAT.UserAgreementRequest>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::CVAT.ThresholdPolicyPoint>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::CVAT.ThresholdPolicyPointRequest>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::CVAT.AnnouncementPreview>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::CVAT.AnnouncementSource>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::CVAT.SocialAuthMethods>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::CVAT.AnnotationRequest>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::CVAT.FunctionCall>))]
@@ -841,6 +852,10 @@ namespace CVAT
                     || typeToConvert == typeof(global::CVAT.AnnotationTypeEnum)
 
                     || typeToConvert == typeof(global::CVAT.AnnotationTypeEnum?)
+
+                    || typeToConvert == typeof(global::CVAT.AnnouncementSource)
+
+                    || typeToConvert == typeof(global::CVAT.AnnouncementSource?)
 
                     || typeToConvert == typeof(global::CVAT.ArType)
 
@@ -1317,6 +1332,16 @@ namespace CVAT
                 if (typeToConvert == typeof(global::CVAT.AnnotationTypeEnum?))
                 {
                     return new global::CVAT.JsonConverters.AnnotationTypeEnumNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::CVAT.AnnouncementSource))
+                {
+                    return new global::CVAT.JsonConverters.AnnouncementSourceJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::CVAT.AnnouncementSource?))
+                {
+                    return new global::CVAT.JsonConverters.AnnouncementSourceNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::CVAT.ArType))
