@@ -475,7 +475,10 @@ namespace CVAT
         /// <param name="org"></param>
         /// <param name="orgId"></param>
         /// <param name="frame"></param>
-        /// <param name="position"></param>
+        /// <param name="position">
+        /// For a 2D point, use [x, y] in image pixels. For a 2D region, use a flat list of image pixel coordinates [x1, y1, x2, y2, ...]. For 3D issues, use [x, y, z] for a point or the 16-value CVAT cuboid format. The first nine cuboid values define its center, Euler rotation, and dimensions.
+        /// </param>
+        /// <param name="metadata"></param>
         /// <param name="job"></param>
         /// <param name="assignee"></param>
         /// <param name="message"></param>
@@ -491,6 +494,7 @@ namespace CVAT
             string? xOrganization = default,
             string? org = default,
             int? orgId = default,
+            global::CVAT.IssueMetadataRequest? metadata = default,
             int? assignee = default,
             bool? resolved = default,
             global::CVAT.AutoSDKRequestOptions? requestOptions = default,
@@ -500,6 +504,7 @@ namespace CVAT
             {
                 Frame = frame,
                 Position = position,
+                Metadata = metadata,
                 Job = job,
                 Assignee = assignee,
                 Message = message,

@@ -178,7 +178,23 @@ namespace CVAT
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.InvitationRead))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.RoleEnum), TypeInfoPropertyName = "RoleEnum2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.InvitationWriteRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.Issue2DView))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.Issue2DViewFormatEnum), TypeInfoPropertyName = "Issue2DViewFormatEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.Issue2DViewRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.Issue3DView))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.Issue3DViewFormatEnum), TypeInfoPropertyName = "Issue3DViewFormatEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.Issue3DViewRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.IssueMetadata))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::CVAT.IssueView>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.IssueView), TypeInfoPropertyName = "IssueView2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.IssueMetadataRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::CVAT.IssueViewRequest>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.IssueViewRequest), TypeInfoPropertyName = "IssueViewRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.IssueRead))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.IssueViewDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.IssueViewDiscriminatorFormat), TypeInfoPropertyName = "IssueViewDiscriminatorFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.IssueViewRequestDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.IssueViewRequestDiscriminatorFormat), TypeInfoPropertyName = "IssueViewRequestDiscriminatorFormat2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.IssueWriteRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.IssuesSummary))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.JobRead))]
@@ -493,6 +509,16 @@ namespace CVAT
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::CVAT.FunctionCall>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::CVAT.QualityRequirement>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
+    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.AggregationEnum?), TypeInfoPropertyName = "NullableAggregationEnum2")]
@@ -509,16 +535,6 @@ namespace CVAT
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ArType?), TypeInfoPropertyName = "NullableArType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
-    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.InputTypeEnum?), TypeInfoPropertyName = "NullableInputTypeEnum2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.OneOf<global::CVAT.ComparatorEnum?, global::CVAT.NullEnum?>?), TypeInfoPropertyName = "NullableOneOfComparatorEnumNullEnum2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.ComparatorEnum?), TypeInfoPropertyName = "NullableComparatorEnum2")]
@@ -545,6 +561,12 @@ namespace CVAT
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.GroundTruthJobCreateTypeEnum?), TypeInfoPropertyName = "NullableGroundTruthJobCreateTypeEnum2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.InputEnum?), TypeInfoPropertyName = "NullableInputEnum2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.RoleEnum?), TypeInfoPropertyName = "NullableRoleEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.Issue2DViewFormatEnum?), TypeInfoPropertyName = "NullableIssue2DViewFormatEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.Issue3DViewFormatEnum?), TypeInfoPropertyName = "NullableIssue3DViewFormatEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.IssueView?), TypeInfoPropertyName = "NullableIssueView2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.IssueViewRequest?), TypeInfoPropertyName = "NullableIssueViewRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.IssueViewDiscriminatorFormat?), TypeInfoPropertyName = "NullableIssueViewDiscriminatorFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.IssueViewRequestDiscriminatorFormat?), TypeInfoPropertyName = "NullableIssueViewRequestDiscriminatorFormat2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.JobStatus?), TypeInfoPropertyName = "NullableJobStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.JobStage?), TypeInfoPropertyName = "NullableJobStage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.OperationStatus?), TypeInfoPropertyName = "NullableOperationStatus2")]
@@ -764,6 +786,8 @@ namespace CVAT
                 internal static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
             options.Converters.Add(new global::CVAT.JsonConverters.DataResponseJsonConverter());
+            options.Converters.Add(new global::CVAT.JsonConverters.IssueViewJsonConverter());
+            options.Converters.Add(new global::CVAT.JsonConverters.IssueViewRequestJsonConverter());
             options.Converters.Add(new global::CVAT.JsonConverters.JobWriteRequestJsonConverter());
             options.Converters.Add(new global::CVAT.JsonConverters.MetaUserJsonConverter());
             options.Converters.Add(new global::CVAT.JsonConverters.RelatedFileMetadataJsonConverter());
@@ -916,6 +940,22 @@ namespace CVAT
                     || typeToConvert == typeof(global::CVAT.InputTypeEnum)
 
                     || typeToConvert == typeof(global::CVAT.InputTypeEnum?)
+
+                    || typeToConvert == typeof(global::CVAT.Issue2DViewFormatEnum)
+
+                    || typeToConvert == typeof(global::CVAT.Issue2DViewFormatEnum?)
+
+                    || typeToConvert == typeof(global::CVAT.Issue3DViewFormatEnum)
+
+                    || typeToConvert == typeof(global::CVAT.Issue3DViewFormatEnum?)
+
+                    || typeToConvert == typeof(global::CVAT.IssueViewDiscriminatorFormat)
+
+                    || typeToConvert == typeof(global::CVAT.IssueViewDiscriminatorFormat?)
+
+                    || typeToConvert == typeof(global::CVAT.IssueViewRequestDiscriminatorFormat)
+
+                    || typeToConvert == typeof(global::CVAT.IssueViewRequestDiscriminatorFormat?)
 
                     || typeToConvert == typeof(global::CVAT.JobStage)
 
@@ -1492,6 +1532,46 @@ namespace CVAT
                 if (typeToConvert == typeof(global::CVAT.InputTypeEnum?))
                 {
                     return new global::CVAT.JsonConverters.InputTypeEnumNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::CVAT.Issue2DViewFormatEnum))
+                {
+                    return new global::CVAT.JsonConverters.Issue2DViewFormatEnumJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::CVAT.Issue2DViewFormatEnum?))
+                {
+                    return new global::CVAT.JsonConverters.Issue2DViewFormatEnumNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::CVAT.Issue3DViewFormatEnum))
+                {
+                    return new global::CVAT.JsonConverters.Issue3DViewFormatEnumJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::CVAT.Issue3DViewFormatEnum?))
+                {
+                    return new global::CVAT.JsonConverters.Issue3DViewFormatEnumNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::CVAT.IssueViewDiscriminatorFormat))
+                {
+                    return new global::CVAT.JsonConverters.IssueViewDiscriminatorFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::CVAT.IssueViewDiscriminatorFormat?))
+                {
+                    return new global::CVAT.JsonConverters.IssueViewDiscriminatorFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::CVAT.IssueViewRequestDiscriminatorFormat))
+                {
+                    return new global::CVAT.JsonConverters.IssueViewRequestDiscriminatorFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::CVAT.IssueViewRequestDiscriminatorFormat?))
+                {
+                    return new global::CVAT.JsonConverters.IssueViewRequestDiscriminatorFormatNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::CVAT.JobStage))
