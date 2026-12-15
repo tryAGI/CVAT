@@ -30,6 +30,12 @@ namespace CVAT
         /// <summary>
         /// Included only in responses
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("metadata")]
+        public global::CVAT.IssueMetadata? Metadata { get; set; }
+
+        /// <summary>
+        /// Included only in responses
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("job")]
         public int? Job { get; set; }
 
@@ -87,6 +93,9 @@ namespace CVAT
         /// <param name="frame">
         /// Included only in responses
         /// </param>
+        /// <param name="metadata">
+        /// Included only in responses
+        /// </param>
         /// <param name="job">
         /// Included only in responses
         /// </param>
@@ -109,6 +118,7 @@ namespace CVAT
             global::CVAT.CommentsSummary comments,
             int? id,
             int? frame,
+            global::CVAT.IssueMetadata? metadata,
             int? job,
             global::CVAT.BasicUser? owner,
             global::CVAT.BasicUser? assignee,
@@ -119,6 +129,7 @@ namespace CVAT
             this.Id = id;
             this.Frame = frame;
             this.Position = position ?? throw new global::System.ArgumentNullException(nameof(position));
+            this.Metadata = metadata;
             this.Job = job;
             this.Owner = owner;
             this.Assignee = assignee;
