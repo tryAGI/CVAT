@@ -402,6 +402,7 @@ namespace CVAT
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.QualityRequirementBulkCreateRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.QualityRequirementRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.QualitySettingsRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.QueueRequestAbandonInputRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.QueueRequestAcquireInputRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.RequestCategoryEnum), TypeInfoPropertyName = "RequestCategoryEnum2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.QueueRequestAcquireOutput))]
@@ -508,7 +509,6 @@ namespace CVAT
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::CVAT.AnnotationRequest>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::CVAT.FunctionCall>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::CVAT.QualityRequirement>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
     internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -519,6 +519,7 @@ namespace CVAT
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.AggregationEnum?), TypeInfoPropertyName = "NullableAggregationEnum2")]

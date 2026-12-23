@@ -74,7 +74,8 @@ namespace CVAT
         public double? RequiredScore { get; set; }
 
         /// <summary>
-        /// The parent requirement. Child requirements inherit comparison settings from it.
+        /// The parent requirement. Child requirements inherit comparison settings from it.<br/>
+        /// The parent is fixed after creation.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("parent_requirement")]
         public int? ParentRequirement { get; set; }
@@ -257,7 +258,8 @@ namespace CVAT
         /// Defines the minimal quality requirements in terms of the selected target metric.
         /// </param>
         /// <param name="parentRequirement">
-        /// The parent requirement. Child requirements inherit comparison settings from it.
+        /// The parent requirement. Child requirements inherit comparison settings from it.<br/>
+        /// The parent is fixed after creation.
         /// </param>
         /// <param name="similarityMetric">
         /// The similarity metric used to match the objects. The supported metrics<br/>
