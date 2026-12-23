@@ -1594,427 +1594,431 @@ namespace CVAT
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.QueueRequestAcquireInputRequest? Type389 { get; set; }
+        public global::CVAT.QueueRequestAbandonInputRequest? Type389 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.RequestCategoryEnum? Type390 { get; set; }
+        public global::CVAT.QueueRequestAcquireInputRequest? Type390 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.QueueRequestAcquireOutput? Type391 { get; set; }
+        public global::CVAT.RequestCategoryEnum? Type391 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.QueueRequestCompleteInputRequest? Type392 { get; set; }
+        public global::CVAT.QueueRequestAcquireOutput? Type392 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::CVAT.AttributedShapeRequest>? Type393 { get; set; }
+        public global::CVAT.QueueRequestCompleteInputRequest? Type393 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.QueueRequestFailInputRequest? Type394 { get; set; }
+        public global::System.Collections.Generic.IList<global::CVAT.AttributedShapeRequest>? Type394 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.QueueRequestUpdateInputRequest? Type395 { get; set; }
+        public global::CVAT.QueueRequestFailInputRequest? Type395 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.RegisterSerializerWithSubscriptions? Type396 { get; set; }
+        public global::CVAT.QueueRequestUpdateInputRequest? Type396 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::CVAT.UserAgreement>? Type397 { get; set; }
+        public global::CVAT.RegisterSerializerWithSubscriptions? Type397 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.UserAgreement? Type398 { get; set; }
+        public global::System.Collections.Generic.IList<global::CVAT.UserAgreement>? Type398 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.RegisterSerializerWithSubscriptionsRequest? Type399 { get; set; }
+        public global::CVAT.UserAgreement? Type399 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::CVAT.UserAgreementRequest>? Type400 { get; set; }
+        public global::CVAT.RegisterSerializerWithSubscriptionsRequest? Type400 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.UserAgreementRequest? Type401 { get; set; }
+        public global::System.Collections.Generic.IList<global::CVAT.UserAgreementRequest>? Type401 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.RelatedImageMetadata? Type402 { get; set; }
+        public global::CVAT.UserAgreementRequest? Type402 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.RelatedFileMetadataDiscriminator? Type403 { get; set; }
+        public global::CVAT.RelatedImageMetadata? Type403 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.RelatedFileMetadataDiscriminatorType? Type404 { get; set; }
+        public global::CVAT.RelatedFileMetadataDiscriminator? Type404 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.RelatedImageMetadataTypeEnum? Type405 { get; set; }
+        public global::CVAT.RelatedFileMetadataDiscriminatorType? Type405 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.ReleaseNote? Type406 { get; set; }
+        public global::CVAT.RelatedImageMetadataTypeEnum? Type406 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.ReplicaJobCreateTypeEnum? Type407 { get; set; }
+        public global::CVAT.ReleaseNote? Type407 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.RequestStatus? Type408 { get; set; }
+        public global::CVAT.ReplicaJobCreateTypeEnum? Type408 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.RequestDataOperation? Type409 { get; set; }
+        public global::CVAT.RequestStatus? Type409 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.UserIdentifiers? Type410 { get; set; }
+        public global::CVAT.RequestDataOperation? Type410 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.RestAuthDetail? Type411 { get; set; }
+        public global::CVAT.UserIdentifiers? Type411 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.RqStatus? Type412 { get; set; }
+        public global::CVAT.RestAuthDetail? Type412 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.RqStatusStateEnum? Type413 { get; set; }
+        public global::CVAT.RqStatus? Type413 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.SSOAuthMethod? Type414 { get; set; }
+        public global::CVAT.RqStatusStateEnum? Type414 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.SelectionSchemaEnum? Type415 { get; set; }
+        public global::CVAT.SSOAuthMethod? Type415 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.SSOLoginURL? Type416 { get; set; }
+        public global::CVAT.SelectionSchemaEnum? Type416 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.SimilarityThresholdPolicyTypeEnum? Type417 { get; set; }
+        public global::CVAT.SSOLoginURL? Type417 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.SimilarityThresholdPolicyModeEnum? Type418 { get; set; }
+        public global::CVAT.SimilarityThresholdPolicyTypeEnum? Type418 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::CVAT.ThresholdPolicyPoint>? Type419 { get; set; }
+        public global::CVAT.SimilarityThresholdPolicyModeEnum? Type419 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.ThresholdPolicyPoint? Type420 { get; set; }
+        public global::System.Collections.Generic.IList<global::CVAT.ThresholdPolicyPoint>? Type420 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::CVAT.ThresholdPolicyPointRequest>? Type421 { get; set; }
+        public global::CVAT.ThresholdPolicyPoint? Type421 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.ThresholdPolicyPointRequest? Type422 { get; set; }
+        public global::System.Collections.Generic.IList<global::CVAT.ThresholdPolicyPointRequest>? Type422 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.SocialAuthMethod? Type423 { get; set; }
+        public global::CVAT.ThresholdPolicyPointRequest? Type423 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.SocialAuthMethods? Type424 { get; set; }
+        public global::CVAT.SocialAuthMethod? Type424 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.SocialLoginSerializerExRequest? Type425 { get; set; }
+        public global::CVAT.SocialAuthMethods? Type425 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TaskFileRequest? Type426 { get; set; }
+        public global::CVAT.SocialLoginSerializerExRequest? Type426 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TaskValidationLayoutRead? Type427 { get; set; }
+        public global::CVAT.TaskFileRequest? Type427 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.OneOf<global::CVAT.ValidationMode?, global::CVAT.NullEnum?>? Type428 { get; set; }
+        public global::CVAT.TaskValidationLayoutRead? Type428 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.ValidationMode? Type429 { get; set; }
+        public global::CVAT.OneOf<global::CVAT.ValidationMode?, global::CVAT.NullEnum?>? Type429 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TaskWriteRequest? Type430 { get; set; }
+        public global::CVAT.ValidationMode? Type430 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.Token? Type431 { get; set; }
+        public global::CVAT.TaskWriteRequest? Type431 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.UpdatesAcknowledgementRequest? Type432 { get; set; }
+        public global::CVAT.Token? Type432 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.UpdatesState? Type433 { get; set; }
+        public global::CVAT.UpdatesAcknowledgementRequest? Type433 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.UpdatesSummary? Type434 { get; set; }
+        public global::CVAT.UpdatesState? Type434 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::CVAT.AnnouncementPreview>? Type435 { get; set; }
+        public global::CVAT.UpdatesSummary? Type435 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::CVAT.AnnouncementSource>? Type436 { get; set; }
+        public global::System.Collections.Generic.IList<global::CVAT.AnnouncementPreview>? Type436 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.Usage? Type437 { get; set; }
+        public global::System.Collections.Generic.IList<global::CVAT.AnnouncementSource>? Type437 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.OneOf<global::CVAT.CreatedViaEnum?, global::CVAT.NullEnum?>? Type438 { get; set; }
+        public global::CVAT.Usage? Type438 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.WebhookType? Type439 { get; set; }
+        public global::CVAT.OneOf<global::CVAT.CreatedViaEnum?, global::CVAT.NullEnum?>? Type439 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.WebhookWriteRequest? Type440 { get; set; }
+        public global::CVAT.WebhookType? Type440 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.CloudstoragesListCredentialsType? Type441 { get; set; }
+        public global::CVAT.WebhookWriteRequest? Type441 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.CloudstoragesListProviderType? Type442 { get; set; }
+        public global::CVAT.CloudstoragesListCredentialsType? Type442 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.EventsListAction? Type443 { get; set; }
+        public global::CVAT.CloudstoragesListProviderType? Type443 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.EventsCreateExportLocation? Type444 { get; set; }
+        public global::CVAT.EventsListAction? Type444 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.JobsListDimension? Type445 { get; set; }
+        public global::CVAT.EventsCreateExportLocation? Type445 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.JobsListMediaType? Type446 { get; set; }
+        public global::CVAT.JobsListDimension? Type446 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.JobsListMode? Type447 { get; set; }
+        public global::CVAT.JobsListMediaType? Type447 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.JobsListStage? Type448 { get; set; }
+        public global::CVAT.JobsListMode? Type448 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.JobsListState? Type449 { get; set; }
+        public global::CVAT.JobsListStage? Type449 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.JobsListType? Type450 { get; set; }
+        public global::CVAT.JobsListState? Type450 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.JobsRetrieveAnnotationsLocation? Type451 { get; set; }
+        public global::CVAT.JobsListType? Type451 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.JobsCreateAnnotationsImportMode? Type452 { get; set; }
+        public global::CVAT.JobsRetrieveAnnotationsLocation? Type452 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.JobsCreateAnnotationsLocation? Type453 { get; set; }
+        public global::CVAT.JobsCreateAnnotationsImportMode? Type453 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.JobsPartialUpdateAnnotationsAction? Type454 { get; set; }
+        public global::CVAT.JobsCreateAnnotationsLocation? Type454 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.JobsRetrieveDataQuality? Type455 { get; set; }
+        public global::CVAT.JobsPartialUpdateAnnotationsAction? Type455 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.JobsRetrieveDataType? Type456 { get; set; }
+        public global::CVAT.JobsRetrieveDataQuality? Type456 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.JobsCreateDatasetExportLocation? Type457 { get; set; }
+        public global::CVAT.JobsRetrieveDataType? Type457 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.LabelsListType? Type458 { get; set; }
+        public global::CVAT.JobsCreateDatasetExportLocation? Type458 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.MembershipsListRole? Type459 { get; set; }
+        public global::CVAT.LabelsListType? Type459 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.ProjectsListStatus? Type460 { get; set; }
+        public global::CVAT.MembershipsListRole? Type460 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.ProjectsCreateBackupExportLocation? Type461 { get; set; }
+        public global::CVAT.ProjectsListStatus? Type461 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.ProjectsCreateDatasetLocation? Type462 { get; set; }
+        public global::CVAT.ProjectsCreateBackupExportLocation? Type462 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.ProjectsCreateDatasetExportLocation? Type463 { get; set; }
+        public global::CVAT.ProjectsCreateDatasetLocation? Type463 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.ProjectsCreateBackupLocation? Type464 { get; set; }
+        public global::CVAT.ProjectsCreateDatasetExportLocation? Type464 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.QualityListConflictsSeverity? Type465 { get; set; }
+        public global::CVAT.ProjectsCreateBackupLocation? Type465 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.QualityListConflictsType? Type466 { get; set; }
+        public global::CVAT.QualityListConflictsSeverity? Type466 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.QualityListJobValidationsStatus? Type467 { get; set; }
+        public global::CVAT.QualityListConflictsType? Type467 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.QualityListReportsTarget? Type468 { get; set; }
+        public global::CVAT.QualityListJobValidationsStatus? Type468 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.QualityRetrieveReportRequirementConfusionFormat? Type469 { get; set; }
+        public global::CVAT.QualityListReportsTarget? Type469 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.QualityRetrieveReportDataFormat? Type470 { get; set; }
+        public global::CVAT.QualityRetrieveReportRequirementConfusionFormat? Type470 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.QualityListSettingsParentType? Type471 { get; set; }
+        public global::CVAT.QualityRetrieveReportDataFormat? Type471 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.QualityListSettingsRequirementsAnnotationType? Type472 { get; set; }
+        public global::CVAT.QualityListSettingsParentType? Type472 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.RequestsListStatus? Type473 { get; set; }
+        public global::CVAT.QualityListSettingsRequirementsAnnotationType? Type473 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.SchemaRetrieveLang? Type474 { get; set; }
+        public global::CVAT.RequestsListStatus? Type474 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.SchemaRetrieveScheme? Type475 { get; set; }
+        public global::CVAT.SchemaRetrieveLang? Type475 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TasksListDimension? Type476 { get; set; }
+        public global::CVAT.SchemaRetrieveScheme? Type476 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TasksListMediaType? Type477 { get; set; }
+        public global::CVAT.TasksListDimension? Type477 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TasksListMode? Type478 { get; set; }
+        public global::CVAT.TasksListMediaType? Type478 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TasksListStatus? Type479 { get; set; }
+        public global::CVAT.TasksListMode? Type479 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TasksListValidationMode? Type480 { get; set; }
+        public global::CVAT.TasksListStatus? Type480 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TasksCreateAnnotationsImportMode? Type481 { get; set; }
+        public global::CVAT.TasksListValidationMode? Type481 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TasksCreateAnnotationsLocation? Type482 { get; set; }
+        public global::CVAT.TasksCreateAnnotationsImportMode? Type482 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TasksPartialUpdateAnnotationsAction? Type483 { get; set; }
+        public global::CVAT.TasksCreateAnnotationsLocation? Type483 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TasksCreateBackupExportLocation? Type484 { get; set; }
+        public global::CVAT.TasksPartialUpdateAnnotationsAction? Type484 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TasksRetrieveDataQuality? Type485 { get; set; }
+        public global::CVAT.TasksCreateBackupExportLocation? Type485 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TasksRetrieveDataType? Type486 { get; set; }
+        public global::CVAT.TasksRetrieveDataQuality? Type486 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TasksCreateDatasetExportLocation? Type487 { get; set; }
+        public global::CVAT.TasksRetrieveDataType? Type487 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.TasksCreateBackupLocation? Type488 { get; set; }
+        public global::CVAT.TasksCreateDatasetExportLocation? Type488 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.WebhooksListType? Type489 { get; set; }
+        public global::CVAT.TasksCreateBackupLocation? Type489 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::CVAT.WebhooksRetrieveEventsType? Type490 { get; set; }
+        public global::CVAT.WebhooksListType? Type490 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::CVAT.SocialAuthMethods>? Type491 { get; set; }
+        public global::CVAT.WebhooksRetrieveEventsType? Type491 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::CVAT.AnnotationRequest>? Type492 { get; set; }
+        public global::System.Collections.Generic.IList<global::CVAT.SocialAuthMethods>? Type492 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::CVAT.FunctionCall>? Type493 { get; set; }
+        public global::System.Collections.Generic.IList<global::CVAT.AnnotationRequest>? Type493 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::CVAT.QualityRequirement>? Type494 { get; set; }
+        public global::System.Collections.Generic.IList<global::CVAT.FunctionCall>? Type494 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::CVAT.QualityRequirement>? Type495 { get; set; }
 
         /// <summary>
         ///

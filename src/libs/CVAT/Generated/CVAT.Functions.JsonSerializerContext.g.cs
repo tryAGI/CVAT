@@ -83,6 +83,7 @@ namespace CVAT
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.SubLabeledTrackRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.PaginatedFunctionList))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::CVAT.Function>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.QueueRequestAbandonInputRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.QueueRequestAcquireInputRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.RequestCategoryEnum), TypeInfoPropertyName = "RequestCategoryEnum2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::CVAT.QueueRequestAcquireOutput))]

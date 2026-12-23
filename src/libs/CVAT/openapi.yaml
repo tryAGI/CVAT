@@ -2,7 +2,7 @@
   "openapi": "3.0.3",
   "info": {
     "title": "CVAT REST API",
-    "version": "2.86.0 (2.0)",
+    "version": "2.87.0 (2.0)",
     "description": "REST API for Computer Vision Annotation Tool (CVAT)",
     "termsOfService": "https://www.google.com/policies/terms/",
     "contact": {
@@ -3386,6 +3386,66 @@
               }
             },
             "description": ""
+          }
+        }
+      }
+    },
+    "/api/functions/queues/{id}/requests/{request_id}/abandon": {
+      "post": {
+        "operationId": "functions_queues_abandon_annotation_request",
+        "summary": "Abandon an annotation request",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string",
+              "pattern": "^function:\\d+$"
+            },
+            "required": true
+          },
+          {
+            "in": "path",
+            "name": "request_id",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "functions"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/QueueRequestAbandonInputRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "security": [
+          {
+            "tokenAuth": []
+          },
+          {
+            "accessTokenAuth": []
+          },
+          {
+            "sessionAuth": [],
+            "csrfAuth": [],
+            "csrfHeaderAuth": []
+          },
+          {
+            "basicAuth": []
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No response body"
           }
         }
       }
@@ -20285,7 +20345,7 @@
           "parent_requirement": {
             "type": "integer",
             "nullable": true,
-            "description": "The parent requirement. Child requirements inherit comparison settings from it."
+            "description": "The parent requirement. Child requirements inherit comparison settings from it.\nThe parent is fixed after creation."
           },
           "similarity_metric": {
             "nullable": true,
@@ -21452,7 +21512,7 @@
           "parent_requirement": {
             "type": "integer",
             "nullable": true,
-            "description": "The parent requirement. Child requirements inherit comparison settings from it."
+            "description": "The parent requirement. Child requirements inherit comparison settings from it.\nThe parent is fixed after creation."
           },
           "effective": {
             "type": "object",
@@ -21906,7 +21966,7 @@
           "parent_requirement": {
             "type": "integer",
             "nullable": true,
-            "description": "The parent requirement. Child requirements inherit comparison settings from it."
+            "description": "The parent requirement. Child requirements inherit comparison settings from it.\nThe parent is fixed after creation."
           },
           "similarity_metric": {
             "nullable": true,
@@ -22115,7 +22175,7 @@
           "parent_requirement": {
             "type": "integer",
             "nullable": true,
-            "description": "The parent requirement. Child requirements inherit comparison settings from it."
+            "description": "The parent requirement. Child requirements inherit comparison settings from it.\nThe parent is fixed after creation."
           },
           "similarity_metric": {
             "nullable": true,
@@ -22314,7 +22374,7 @@
           "parent_requirement": {
             "type": "integer",
             "nullable": true,
-            "description": "The parent requirement. Child requirements inherit comparison settings from it."
+            "description": "The parent requirement. Child requirements inherit comparison settings from it.\nThe parent is fixed after creation."
           },
           "similarity_metric": {
             "nullable": true,
@@ -22548,6 +22608,20 @@
         ],
         "type": "string",
         "description": "* `accuracy` - ACCURACY\n* `precision` - PRECISION\n* `recall` - RECALL\n* `jaccard_index` - JACCARD_INDEX\n* `dice` - DICE\n* `mean_accuracy` - MEAN_ACCURACY\n* `mean_precision` - MEAN_PRECISION\n* `mean_recall` - MEAN_RECALL\n* `mean_jaccard_index` - MEAN_JACCARD_INDEX\n* `mean_dice` - MEAN_DICE\n* `label_accuracy` - LABEL_ACCURACY\n* `label_precision` - LABEL_PRECISION\n* `label_recall` - LABEL_RECALL\n* `label_jaccard_index` - LABEL_JACCARD_INDEX\n* `label_dice` - LABEL_DICE"
+      },
+      "QueueRequestAbandonInputRequest": {
+        "type": "object",
+        "properties": {
+          "agent_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64,
+            "pattern": "\\w+"
+          }
+        },
+        "required": [
+          "agent_id"
+        ]
       },
       "QueueRequestAcquireInputRequest": {
         "type": "object",
