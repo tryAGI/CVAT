@@ -70,6 +70,28 @@ namespace CVAT
         /// <param name="number"></param>
         /// <param name="quality"></param>
         /// <param name="type"></param>
+        /// <param name="destination">The buffer writer the response body is written to without materializing a byte array.</param>
+        /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
+        /// <param name="cancellationToken">The token to cancel the operation with</param>
+        /// <returns>The number of bytes written to <paramref name="destination"/>.</returns>
+        /// <exception cref="global::CVAT.ApiException"></exception>
+        global::System.Threading.Tasks.Task<long> JobsRetrieveDataWriteToAsync(
+            int id,
+            global::CVAT.JobsRetrieveDataType type,
+            global::System.Buffers.IBufferWriter<byte> destination,
+            int? index = default,
+            int? number = default,
+            global::CVAT.JobsRetrieveDataQuality? quality = default,
+            global::CVAT.AutoSDKRequestOptions? requestOptions = default,
+            global::System.Threading.CancellationToken cancellationToken = default);
+        /// <summary>
+        /// Get data of a job
+        /// </summary>
+        /// <param name="id"></param>
+        /// <param name="index"></param>
+        /// <param name="number"></param>
+        /// <param name="quality"></param>
+        /// <param name="type"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::CVAT.ApiException"></exception>
